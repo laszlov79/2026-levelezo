@@ -3,6 +3,7 @@ Parkolóház-szimulátor
 Hallgató: Vajda László
 Tantárgy: Szkript nyelvek – Python
 Monogram: VL
+Neptun ód: ODKFZ5
 
 Feladat leírása
 
